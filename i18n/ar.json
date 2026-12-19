@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` runs a command of the binary in the web container,": "\"` يشغّل أمرًا من الملف التنفيذي داخل حاوية الويب،",
+  "` says what the app is; `--pocketbase \"": "` يعرض ما هو التطبيق؛ `--pocketbase \"",
+  "` sets up webship-js with the PocketBase step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات PocketBase؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-pocketbase-project.sh": "`bash cmd-pocketbase-project.sh",
+  "`bash cmd-tools-pocketbase-cli.sh": "`bash cmd-tools-pocketbase-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "served as a daemon of a DDEV project of type generic (no database container: the data is in SQLite files of the app; the web container capped at 1 GB) at https://": "يُقدَّم كخدمة خلفية في مشروع DDEV من النوع generic (بلا حاوية قاعدة بيانات: البيانات في ملفات SQLite خاصة بالتطبيق؛ حاوية الويب محدودة بـ 1 GB) على https://",
+  "PocketBase": "PocketBase",
+  "A builder for apps of the open-source back end PocketBase (its release binary, the test data and the default accounts), and the tools of its container": "منشئ لتطبيقات الواجهة الخلفية مفتوحة المصدر PocketBase (ملفها التنفيذي الرسمي وبيانات الاختبار والحسابات الافتراضية)، وأدوات حاويتها"
+}
