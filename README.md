@@ -171,7 +171,9 @@ its own. The tool adds the app's data and migrations folders to the command.
 
 Each account (`<name>@example.com`) has the password of the workspace's other default lists. They are written from a
 file only its owner reads, which the site script reads and deletes (never on a command line of the host). **Cancel**
-removes them. They are for local apps and for tests.
+removes them, except the app's last superuser: the back end refuses to delete it (an app with none would ask its first
+visitor to make one), so `administrator` stays when it is the only one, and the tool says so. They are for local apps
+and for tests.
 
 The row's Tests menu offers **Add the test users** and **Cancel the test users** for an app this plugin claims: they
 run the same list as
